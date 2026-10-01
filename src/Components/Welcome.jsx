@@ -13,19 +13,19 @@ const Welcome = ({ progress }) => {
   }
 
   const scale = useTransform(progress, [0, 1], [1, 0.4]);
-  const opacity = useTransform(progress, [0, 1], [1, 0.5]);
+  const opacity = useTransform(progress, [0, 1], [1, 1]);
 
   return (
-    <div className="h-screen sticky top-0 w-full flex flex-col bg-[#07101D] items-center justify-between text-white">
+    <div className="h-screen sticky top-0 w-full flex flex-col bg-[url('/verde.png')] items-center justify-between text-white">
       <motion.div
         style={{ scale, opacity }}
       >
         <div className="flex flex-col h-screen justify-start items-start gap-2 xl:flex-row xl:gap-4">
-          <div className="w-full flex justify-start items-start">
+          <div className="w-full h-screen flex justify-center items-center">
             <img src="/Logo.png" alt="Innovanto" className='w-1/2 md:w-2/3 lg:w-1/2' />
           </div>
           <div className="flex flex-col h-full items-center justify-center p-4">
-            <div className='flex flex-col items-center justify-center bg-gradient-to-b from-neon/40 to-zinc-950/80 border border-neon/20 p-10 lg:p-16 rounded-4xl'>
+            <div className='flex flex-col items-center justify-center bg-[url("/azul.png")] border border-neon/20 p-10 lg:p-16 rounded-4xl'>
               <h1 className="text-4xl text-center font-bold italic mb-4 xl:w-3xl xl:text-2xl 2xl:text-4xl 2xl:text-nowrap">
                 Impulsamos tu crecimiento digital.
               </h1>

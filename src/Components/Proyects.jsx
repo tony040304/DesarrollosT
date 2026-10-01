@@ -9,10 +9,10 @@ const Proyects = ({ urlImg1, urlImg2, urlImg3, x, x1, y = 0, xTrans = -250, x1tr
             <div className="h-screen flex-col items-center justify-center gap-8">
                 <div className="relative flex flex-row items-end justify-center gap-8 xl:gap-70">
                     <CardLogo>
-                        <img src="/Logos/MostraGalery.png" alt="" className="w-15 lg:w-20 lg:pb-10 rounded-4xl" />
+                        <img src="/Logos/MostraGalery.png" alt="" className="w-15 lg:w-40 h-full rounded-xl" />
                     </CardLogo>
                     <CardLogo>
-                        <img src="/Logos/ColegioOpticos.png" alt="" className="w-12 top-20 lg:w-20 lg:pt-50 rounded-3xl" />
+                        <img src="/Logos/ColegioOpticos.png" alt=""className="w-15 lg:w-40 rounded-xl" />
                     </CardLogo>
                     <CardLogo>
                         <img src="/Logos/Musa.png" alt="" className="lg:w-40 w-15 rounded-4xl" />
