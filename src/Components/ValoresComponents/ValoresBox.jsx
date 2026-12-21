@@ -14,13 +14,8 @@ const ValoresBox = ({ valor, descripcion, vh, posi }) => {
         <motion.div
             style={{
                 x,
-<<<<<<< Updated upstream
-                top: `${vh}vh`,
-                height: `calc(100vh - ${vh}vh)`
-=======
                 top: `${vh}dvh`,
                 height: `calc(100dvh - ${vh}dvh)`
->>>>>>> Stashed changes
             }}
             className="absolute left-1/2 -translate-x-1/2 w-1/3 border border-neon/20 bg-gradient-to-b from-[#191E0F] to-slate-950/90 p-8 shadow-[0_30px_80px_rgba(0,0,0,0.35)] backdrop-blur-2xl"
         >

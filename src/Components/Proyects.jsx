@@ -1,8 +1,4 @@
 import React from 'react'
-<<<<<<< Updated upstream
-import { motion } from "framer-motion";
-=======
->>>>>>> Stashed changes
 import CardLogo from './Card/CardLogo';
 
 const logoRows = [
@@ -41,29 +37,6 @@ const logoRows = [
 
 const Proyects = ({ title }) => {
     return (
-<<<<<<< Updated upstream
-        <div className={`h-screen flex flex-col items-center justify-start  bg-[url('/blanco.png')] bg-cover bg-center object-bottom-right gap-40`}>
-            <h1 className='font-black pt-4 text-5xl md:text-7xl xl:text-7xl text-nowrap text-neonblue  w-full flex justify-center items-center text-center'>{title}</h1>
-            <div className="h-screen flex-col items-center justify-center gap-8">
-                <div className="relative flex flex-row items-end justify-center gap-8 xl:gap-70">
-                    <CardLogo>
-                        <img src="/Logos/MostraGalery.png" alt="" className="w-15 lg:w-40 h-full rounded-xl" />
-                    </CardLogo>
-                    <CardLogo>
-                        <img src="/Logos/ColegioOpticos.png" alt=""className="w-15 lg:w-40 rounded-xl" />
-                    </CardLogo>
-                    <CardLogo>
-                        <img src="/Logos/Musa.png" alt="" className="lg:w-40 w-15 rounded-4xl" />
-                    </CardLogo>
-                </div>
-                <div className="flex flex-row items-end justify-center gap-4 xl:gap-70">
-                    <CardLogo>
-                        <img src="/Logos/Marvel.png" alt="" className="w-15 lg:w-40" />
-                    </CardLogo>
-                    <CardLogo>
-                        <img src="/Logos/Opticadelsiglo.png" alt="" className="w-20 lg:w-40" />
-                    </CardLogo>
-=======
         <div className={`h-dvh flex flex-col items-center justify-start  bg-[url('/blanco.png')] bg-cover bg-center object-bottom-right gap-40`}>
             <h1 className='font-black pt-24 text-5xl md:text-7xl xl:text-7xl text-nowrap text-neonblue  w-full flex justify-center items-center text-center'>{title}</h1>
             <div className='flex flex-col justify-center items-center bg-white/90 shadow-lg blur-shadow-black border-2 border-black/40 w-fit py-8 px-8 rounded-xl z-30 hover:bg-white hover:brightness-110 hover:shadow-[0_0_20px_rgba(0,0,0,0)] transition-all'>
@@ -77,7 +50,6 @@ const Proyects = ({ title }) => {
                             <img src={logo.src} alt={logo.alt} className={logo.imageClassName} />
                         </CardLogo>
                     ))}
->>>>>>> Stashed changes
                 </div>
             </div>
         </div>

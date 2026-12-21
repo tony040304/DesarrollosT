@@ -99,13 +99,8 @@
 
 @keyframes aurora-driftX {
   0%   { transform: translateX(-3%) translateY(0) scaleY(1); }
-<<<<<<< Updated upstream
-  50%  { transform: translateX(3%) translateY(1.5vh) scaleY(1.08); }
-  100% { transform: translateX(-2%) translateY(-1vh) scaleY(0.96); }
-=======
   50%  { transform: translateX(3%) translateY(1.5dvh) scaleY(1.08); }
   100% { transform: translateX(-2%) translateY(-1dvh) scaleY(0.96); }
->>>>>>> Stashed changes
 }
 
 @keyframes aurora-driftY {
