@@ -45,7 +45,11 @@ const NavBar = ({ visible }) => {
         window.scrollY > visible && (
           <div className='flex w-full justify-center'>
 
+<<<<<<< Updated upstream
           <nav className='flex w-2/3 h-[70px] rounded-3xl border border-neonblue bg-white backdrop-blur p-2 px-2 mt-2 md:px-6 lg:px-12 xl:px-20 2xl:px-32 fixed align-middle top-0 z-50 shadow-md'>
+=======
+          <nav className='flex w-2/3 h-[70px] rounded-3xl border border-neonblue bg-white/80 backdrop-blur-xl p-2 px-2 mt-2 md:px-6 lg:px-12 xl:px-20 2xl:px-32 fixed align-middle top-0 z-50 shadow-md'>
+>>>>>>> Stashed changes
             <div className='flex flex-row items-center justify-between w-full px-6'>
               <motion.div className='w-20 cursor-pointer'
                 initial={{ x: -100, opacity: 0 }}
@@ -73,7 +77,11 @@ const NavBar = ({ visible }) => {
                     initial="hidden"
                     animate="visible"
                     exit="exit"
+<<<<<<< Updated upstream
                     className="fixed top-0 right-0 h-screen w-3/4 bg-zinc-900 z-50 p-6"
+=======
+                    className="fixed top-0 right-0 h-dvh w-3/4 bg-zinc-900 z-50 p-6"
+>>>>>>> Stashed changes
                     >
                       <button
                         onClick={() => setNavOpen(false)}

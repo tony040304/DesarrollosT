@@ -4,15 +4,19 @@ import InstagramLogo from './InstagramLogo'
 
 const Contacto = () => {
 
-    const GoWhats = () => {
-        window.open("https://api.whatsapp.com/send?phone=3416465444", "_blank");
-        fbq('track', 'Contact', {
-            method: 'WhatsApp'
-        });
-    };
+    // const GoWhats = () => {
+    //     window.open("https://api.whatsapp.com/send?phone=3416465444", "_blank");
+    //     fbq('track', 'Contact', {
+    //         method: 'WhatsApp'
+    //     });
+    // };
 
     return (
+<<<<<<< Updated upstream
         <div className="h-screen flex flex-col justify-center items-center bg-gradient-to-b from-[#0a0e1a] to-[#080954] p-16">
+=======
+        <div className="h-dvh flex flex-col justify-center items-center bg-gradient-to-b from-[#0a0e1a] to-[#080954] p-16">
+>>>>>>> Stashed changes
             <h2 className="text-5xl font-bold text-center text-white mb-16">Contacto</h2>
 
             <div className="grid md:grid-cols-2 gap-10 items-start">

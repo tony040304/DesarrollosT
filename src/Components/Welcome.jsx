@@ -16,12 +16,21 @@ const Welcome = ({ progress }) => {
   const opacity = useTransform(progress, [0, 1], [1, 1]);
 
   return (
+<<<<<<< Updated upstream
     <div className="h-screen sticky top-0 w-full flex flex-col bg-[url('/verde.png')] items-center justify-between text-white">
       <motion.div
         style={{ scale, opacity }}
       >
         <div className="flex flex-col h-screen justify-start items-start gap-2 xl:flex-row xl:gap-4">
           <div className="w-full h-screen flex justify-center items-center">
+=======
+    <div className="h-dvh sticky top-0 w-full flex flex-col bg-[url('/verde.png')] items-center justify-between text-white">
+      <motion.div
+        style={{ scale, opacity }}
+      >
+        <div className="flex flex-col h-dvh justify-start items-start gap-2 xl:flex-row xl:gap-4">
+          <div className="w-full h-dvh flex justify-center items-center">
+>>>>>>> Stashed changes
             <img src="/Logo.png" alt="Innovanto" className='w-1/2 md:w-2/3 lg:w-1/2' />
           </div>
           <div className="flex flex-col h-full items-center justify-center p-4">

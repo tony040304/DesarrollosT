@@ -10,7 +10,11 @@ const Presentation = () => {
       <NavBar visible={700} />
       <section
         id="presentation"
+<<<<<<< Updated upstream
         className="relative min-h-screen h-full flex flex-col items-center justify-center p-4 bg-primario overflow-hidden bg-[#02051E] bg-cover bg-cente"
+=======
+        className="relative min-h-dvh h-full flex flex-col items-center justify-center p-4 bg-primario overflow-hidden bg-[#02051E] bg-cover bg-cente"
+>>>>>>> Stashed changes
       >
         <div className="relative z-10 w-full flex flex-col items-center">
           <PresentationComponents

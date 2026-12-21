@@ -22,8 +22,13 @@ const Valores = () => {
 
     return (
         <motion.div style={{ background }}>
+<<<<<<< Updated upstream
             <div ref={containerRef} className="h-[500vh]  z-0">
                 <div className="sticky top-0 h-screen flex items-center overflow-hidden">
+=======
+            <div ref={containerRef} className="h-[500dvh]  z-0">
+                <div className="sticky top-0 h-dvh flex items-center overflow-hidden">
+>>>>>>> Stashed changes
                     <motion.h3 style={{ color: text }} className='absolute top-20 w-full text-center text-4xl md:text-7xl font-bold z-10'>Nuestros valores</motion.h3>
                     <ValoresBox vh={"25"} posi={"300"} valor={"Innovación"} descripcion={"Aplicamos tecnología y nuevas ideas de manera estratégica, enfocándonos en resolver problemas concretos y mejorar resultados, evitando la complejidad innecesaria."} />
                     <ValoresBox vh={"25"} posi={"440"} valor={"Transparencia"} descripcion={"Mantenemos una comunicación clara y honesta en todo momento, brindando información precisa para la toma de decisiones, incluso en contextos desafiantes."} />
