@@ -35,7 +35,7 @@ const Planes2 = ({ mobile, md, lg, xl, fondo, title, click }) => {
         }
     }
     return (
-        <div className={`${!isOpen ? 'h-screen' : 'h-fit'} w-full flex flex-col justify-start items-center ${fondo}`}>
+        <div className={`${!isOpen ? 'h-dvh' : 'h-fit'} w-full flex flex-col justify-start items-center ${fondo}`}>
             <h1 className='font-black text-4xl md:text-7xl xl:text-7xl text-wrap text-neon p-8 text-center mt-16'>{title}</h1>
             <div className='flex justify-center items-center p-12 h-fit w-full'>
                 <AnimatePresence mode="wait">
